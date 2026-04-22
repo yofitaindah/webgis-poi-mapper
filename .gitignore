@@ -1,0 +1,9 @@
+# Folder library (berat, jangan di-push)
+node_modules/
+
+# File konfigurasi database (berisi password, jangan di-push)
+.env
+
+# Folder hasil build
+dist/
+.DS_Store
